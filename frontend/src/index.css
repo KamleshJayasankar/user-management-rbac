@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global base styling for the Vite React frontend. */
+@layer base {
+  body {
+    @apply min-h-screen bg-slate-100 text-slate-900 antialiased;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  }
+
+  * {
+    @apply box-border;
+  }
+
+  button,
+  input,
+  select {
+    @apply focus:outline-none;
+  }
+}
