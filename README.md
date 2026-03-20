@@ -97,7 +97,7 @@ npm run dev
 6. Open the apps locally.
 
 - Frontend: `http://localhost:5173`
-- Backend: `http://localhost:5000`
+- Backend: `http://localhost:8000`
 
 ## Default Login Credentials
 
